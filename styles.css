@@ -1,0 +1,1139 @@
+/* Styles de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #fff;
+    background-color: #020617; /* bleu très foncé */
+}
+
+/* Thème clair appliqué quand body a la classe .theme-light */
+/* thème clair supprimé, mode sombre uniquement */
+
+/* En-tête et Navigation */
+.en-tete {
+    background-color: #020617;
+    color: white;
+    padding: 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    border-bottom: 1px solid #1e293b;
+}
+
+.barre-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0;
+    padding: 0;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.lien-nav {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    padding: 20px 30px;
+    border-radius: 0;
+    background-color: transparent;
+    font-size: 14px;
+    font-weight: 400;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.lien-nav:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Contenu principal */
+.contenu-principal {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #020617;
+    min-height: calc(100vh - 60px);
+    margin-top: 60px;
+}
+
+.titre-page {
+    font-size: 40px;          /* avant 48px */
+    color: #fff;
+    text-align: center;
+    margin: 10px 0;           /* réduit la marge */
+    padding: 25px 20px 15px;  /* avant 80px 20px 40px */
+    font-weight: 300;
+    letter-spacing: 1px;      /* plus discret */
+}
+
+.titre-section {
+    font-size: 28px;
+    color: #fff;
+    margin-bottom: 40px;
+    margin-top: 0;
+    font-weight: 300;
+    padding: 0 40px;
+    letter-spacing: 1px;
+}
+
+/* Page d'accueil */
+.section-accueil {
+    margin-bottom: 0;
+    background-color: #020617;
+    min-height: calc(100vh - 60px);
+    display: flex;
+    align-items: center;
+    padding: 0;
+}
+
+.conteneur-accueil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 2rem;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.photo-profil img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 188, 212, 0.3);
+}
+
+.placeholder-photo {
+    width: 400px;
+    height: 630px;
+    background: linear-gradient(135deg, #1e293b 0%, #020617 100%);
+    border: 1px solid #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-size: 18px;
+    color: #666;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+
+.info-principale {
+    flex: 1;
+    color: white;
+}
+
+.titre-principal {
+    font-size: 72px;
+    color: white;
+    margin-bottom: 30px;
+    font-weight: 300;
+    line-height: 1.2;
+    letter-spacing: 2px;
+}
+
+.biographie p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.7);
+    font-weight: 300;
+}
+
+.section-reseaux {
+    text-align: center;
+    margin-top: 0;
+    padding: 80px 40px;
+    background-color: #020617;
+}
+
+.section-reseaux .titre-section {
+    margin-top: 0;
+    padding: 0;
+}
+
+.liste-reseaux {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.lien-reseau {
+    font-size: 32px;      /* taille des icônes */
+    color: #333;
+    transition: 0.3s;
+}
+
+.lien-reseau:hover {
+    color: #b88cd2;       /* couleur survol (bleu) */
+    transform: scale(1.2);
+}
+
+/* Page Diplômes */
+.liste-diplomes {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 60px 40px;
+}
+
+.carte-diplome {
+    background: radial-gradient(circle at top left, #111827, #020617);
+    border: 1px solid rgba(148, 163, 184, 0.5);
+    border-radius: 16px;
+    padding: 32px 28px;
+    width: 340px;
+    text-align: left;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.7);
+}
+
+.carte-diplome:hover {
+    border-color: #38bdf8;
+    transform: translateY(-6px);
+    box-shadow: 0 26px 60px rgba(15, 23, 42, 0.85);
+}
+
+.image-diplome {
+    margin-bottom: 30px;
+}
+
+.placeholder-image {
+    width: 100%;
+    height: 220px;
+    background: #020617;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #1f2937;
+}
+
+.placeholder-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.titre-diplome {
+    font-size: 22px;
+    color: #e5e7eb;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.description-diplome {
+    font-size: 14px;
+    color: #9ca3af;
+    line-height: 1.7;
+}
+
+/* Page Compétences */
+.section-competences {
+    margin-bottom: 60px;
+    padding: 0 60px 60px;
+}
+
+.grille-competences {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.carte-competence {
+    background-color: #020617;
+    border: 1px solid #1f2937;
+    border-radius: 0;
+    padding: 30px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.carte-competence:hover {
+    border-color: #fff;
+    transform: translateY(-3px);
+}
+
+.carte-competence h3 {
+    font-size: 20px;
+    color: #fff;
+    margin-bottom: 15px;
+    font-weight: 300;
+}
+
+.lien-voir-plus {
+    color: #999;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 400;
+    transition: color 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.lien-voir-plus:hover {
+    color: #fff;
+}
+
+.conteneur-langues-droite {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* aligne à droite */
+    gap: 20px;
+    max-width: 300px; /* largeur réduite */
+    margin-left: auto; /* pousse le conteneur à droite */
+}
+
+.carte-langue {
+    width: 100%; /* prend toute la largeur du conteneur */
+    text-align: left; /* garde le texte à gauche dans le bloc */
+}
+
+.section-langues {
+    margin-top: 80px;
+    padding: 0 60px 60px;
+}
+
+.liste-langues {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.carte-langue h3 {
+    font-size: 20px;
+    color: #fff;
+    margin-bottom: 15px;
+    font-weight: 300;
+}
+
+.barre-progression {
+    background-color: #020617;
+    height: 20px;
+    border-radius: 0;
+    overflow: hidden;
+    border: 1px solid #1f2937;
+}
+
+.niveau-langue {
+    background-color: #fff;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 10px;
+    color: #000;
+    font-weight: 600;
+    font-size: 12px;
+    transition: width 0.5s ease;
+}
+
+/* Page Stages */
+.section-stage {
+    text-align: center;
+    padding: 0 60px 80px;
+}
+
+.logo-entreprise {
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.logo-entreprise img {
+    width: 150px;      /* taille du cercle */
+    height: 150px;     /* même valeur que width */
+    border-radius: 50%;
+    object-fit: cover; /* pour bien centrer l’image */
+    overflow: hidden;
+}
+
+.description-stage {
+    text-align: left;
+    margin-bottom: 60px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.description-stage p {
+    font-size: 17px;
+    line-height: 1.9;
+    color: rgba(191, 219, 254, 0.8);
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+
+.sous-titre-section {
+    font-size: 28px;
+    color: #fff;
+    margin-bottom: 15px;
+    font-weight: 300;
+}
+
+.conteneur-videos {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.placeholder-video {
+    width: 450px;
+    height: 300px;
+    background: #020617;
+    border: 1px solid #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0;
+    font-size: 16px;
+    color: #666;
+}
+
+/* Page Matières */
+.section-matieres {
+    overflow-x: auto;
+    padding: 0 60px 80px;
+}
+
+.tableau-matieres {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 40px;
+    background-color: #020617;
+    border: 1px solid #1e293b;
+}
+
+.tableau-matieres th {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 20px;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #1e293b;
+}
+
+.tableau-matieres td {
+    padding: 18px 20px;
+    border-bottom: 1px solid #1e293b;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.tableau-matieres tr:hover {
+    background-color: #1a1a1a;
+}
+
+/* Page Passions */
+.grille-sections {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 0 60px 80px;
+}
+
+.section-passions,
+.section-sports,
+.section-qualites,
+.section-defauts {
+    background-color: #020617;
+    border: 1px solid #1f2937;
+    border-radius: 0;
+    padding: 35px;
+    transition: all 0.3s ease;
+}
+
+.section-passions:hover,
+.section-sports:hover,
+.section-qualites:hover,
+.section-defauts:hover {
+    border-color: #fff;
+}
+
+.grille-sections h2 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    margin-top: 0;
+    padding: 0;
+    color: #fff;
+    font-weight: 300;
+    border-bottom: 1px solid #1f2937;
+    padding-bottom: 15px;
+}
+
+.liste-passions {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.carte-passion {
+     width: 220px;
+    text-align: center;
+}
+
+.carte-passion h3 {
+    font-size: 16px;
+    color: #fff;
+    margin-top: 10px;
+    font-weight: 300;
+}
+
+.image-passion {
+    margin-bottom: 10px;
+}
+
+.image-passion .placeholder-image {
+    width: 220px;
+    height: 260px;
+    border-radius: 0;
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+}
+
+.liste-sports,
+.liste-qualites,
+.liste-defauts {
+    list-style-position: inside;
+    font-size: 16px;
+    line-height: 2;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.liste-sports li,
+.liste-qualites li,
+.liste-defauts li {
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
+
+/* Page Quiz */
+.formulaire-quiz {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 60px 80px;
+}
+
+.question {
+    background: radial-gradient(circle at top left, #111827, #020617);
+    border: 1px solid rgba(148, 163, 184, 0.5);
+    border-radius: 16px;
+    padding: 28px 24px;
+    margin-bottom: 25px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    box-shadow: 0 16px 34px rgba(15, 23, 42, 0.6);
+}
+
+.question:hover {
+    border-color: #38bdf8;
+    transform: translateY(-4px);
+    box-shadow: 0 24px 55px rgba(15, 23, 42, 0.85);
+}
+
+.texte-question {
+    font-size: 18px;
+    font-weight: 300;
+    color: #fff;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.question label {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 12px 15px;
+    border-radius: 0;
+    transition: all 0.2s ease;
+    color: rgba(255, 255, 255, 0.7);
+    border: 1px solid transparent;
+}
+
+.question label:hover {
+    background-color: #1a1a1a;
+    border-color: #333;
+}
+
+.question input[type="radio"] {
+    margin-right: 12px;
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+}
+
+.bouton-soumettre {
+    background-color: #fff;
+    color: #000;
+    border: none;
+    padding: 16px 50px;
+    font-size: 14px;
+    border-radius: 0;
+    cursor: pointer;
+    display: block;
+    margin: 50px auto;
+    font-weight: 400;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.bouton-soumettre:hover {
+    background-color: #000;
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+.resultat-quiz {
+    display: none;
+    background-color: #020617;
+    border: 1px solid #1f2937;
+    border-radius: 16px;
+    padding: 40px 36px;
+    margin: 40px auto;
+    max-width: 900px;
+    text-align: left;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
+}
+
+.resultat-quiz h2 {
+    color: #fff;
+    margin-bottom: 30px;
+    font-size: 32px;
+    font-weight: 300;
+}
+
+.resultat-quiz h3 {
+    color: #fff;
+    margin-top: 40px;
+    margin-bottom: 25px;
+    font-size: 24px;
+    font-weight: 300;
+}
+
+.score {
+    font-size: 48px;
+    font-weight: 300;
+    color: #fff;
+    margin-bottom: 40px;
+}
+
+.liste-reponses {
+    text-align: left;
+    list-style: none;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+.liste-reponses li {
+    padding: 15px 20px;
+    margin-bottom: 12px;
+    border-radius: 0;
+    font-size: 15px;
+    line-height: 1.6;
+    border-left: 3px solid transparent;
+}
+
+.liste-reponses .correcte {
+    background-color: rgba(76, 175, 80, 0.1);
+    color: #4caf50;
+    border-left-color: #4caf50;
+}
+
+.liste-reponses .incorrecte {
+    background-color: rgba(244, 67, 54, 0.1);
+    color: #f44336;
+    border-left-color: #f44336;
+}
+
+/* Page Contact */
+.section-contact {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 60px 80px;
+}
+
+.formulaire-contact {
+    background-color: #020617;
+    border: 1px solid #1f2937;
+    border-radius: 0;
+    padding: 50px;
+}
+
+.champ-formulaire {
+    margin-bottom: 30px;
+}
+
+.champ-formulaire label {
+    display: block;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 10px;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.champ-formulaire input,
+.champ-formulaire textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #1f2937;
+    border-radius: 0;
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: all 0.3s ease;
+    background-color: #1a1a1a;
+    color: #fff;
+}
+
+.champ-formulaire input:focus,
+.champ-formulaire textarea:focus {
+    outline: none;
+    border-color: #fff;
+}
+
+/* Page Témoignage */
+.section-temoignage {
+    text-align: center;
+    padding: 0 60px 80px;
+}
+
+.logo-iit {
+    margin-bottom: 50px;
+    
+}
+
+.reseaux-iit {
+    margin: 50px 0;
+}
+
+.reseaux-iit h3 {
+    font-size: 22px;
+    color: #fff;
+    margin-bottom: 25px;
+    font-weight: 300;
+}
+
+.texte-temoignage {
+    max-width: 1000px;
+    margin: 60px auto;
+    text-align: left;
+   
+    padding: 50px;
+    border-radius: 0;
+    border: 2px solid #1f2937;
+}
+
+.texte-temoignage p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 1.9;
+    color: white;
+    font-weight: bold;
+}
+
+/* Pied de page */
+.pied-de-page {
+    background-color: #020617;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 0;
+    border-top: 1px solid #1f2937;
+}
+
+.pied-de-page p {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.5);
+    letter-spacing: 1px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .conteneur-accueil {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 30px;
+    }
+    
+    .section-accueil {
+        padding: 50px 20px;
+    }
+    
+    .titre-principal {
+        font-size: 42px;
+    }
+    
+    .placeholder-photo {
+        width: 280px;
+        height: 350px;
+    }
+    
+    .barre-navigation {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .lien-nav {
+        padding: 15px 20px;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .liste-diplomes,
+    .grille-competences {
+        justify-content: center;
+    }
+    
+    .grille-sections {
+        grid-template-columns: 1fr;
+    }
+    
+  .titre-page {
+    font-size: 28px;        /* avant 36px */
+    padding: 20px 20px 10px; /* avant 50px 20px 30px */
+    }
+
+    
+    .section-competences,
+    .section-langues,
+    .section-matieres,
+    .section-contact,
+    .section-temoignage,
+    .formulaire-quiz {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+.page-passions {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 colonnes */
+    gap: 30px;
+    padding: 30px;
+}
+
+.bloc {
+    background: radial-gradient(circle at top left, #111827, #020617);
+    padding: 28px 24px;
+    border-radius: 16px;
+    border: 1px solid rgba(148, 163, 184, 0.5);
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.7);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.bloc h2 {
+    text-align: center;
+    margin-bottom: 12px;
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #e5e7eb;
+}
+
+.bloc:hover {
+    border-color: #38bdf8;
+    transform: translateY(-6px);
+    box-shadow: 0 26px 60px rgba(15, 23, 42, 0.85);
+}
+
+/* AFFICHAGE DES PASSIONS */
+.items {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.item {
+    text-align: center;
+}
+
+.img-passion {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #333;
+}
+
+/* LISTES DES SPORTS / QUALITÉS / DÉFAUTS */
+.liste-simplifiee {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+.liste-simplifiee li {
+    margin-bottom: 8px;
+}
+
+.bouton-cv {
+    background-color: rgb(204, 181, 153);
+    color: #121212;
+    padding: 1rem 1rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.bouton-cv:hover {
+    background-color: rgb(209, 171, 124);
+}
+
+/* Mise en page principale */
+.container-principal {
+    width: 90%;
+    margin: auto;
+     margin-bottom: 110px;
+    padding-top: 20px;
+}
+
+/* Layout 2 colonnes */
+.layout-2-colonnes {
+    display: grid;
+    grid-template-columns: 70% 30%; /* Gauche large – Droite petite */
+    gap: 30px;
+}
+
+/* ---- COLONNE GAUCHE (Frameworks) ---- */
+.bloc-frameworks {
+    background: #000000;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.grille-frameworks {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 15px;
+}
+
+.carte-item {
+    background: rgb(58, 55, 55);
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 0 6px rgba(0,0,0,0.1);
+}
+
+/* ---- COLONNE DROITE (Langues) ---- */
+.bloc-langues {
+    background: #000000;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.langue-item {
+    margin-bottom: 20px;
+}
+
+.barre {
+    background: rgb(58, 55, 55)d;
+    height: 18px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.niveau {
+    height: 100%;
+    background: #6888ac;
+    color: white;
+    font-size: 12px;
+    text-align: center;
+    line-height: 18px;
+}
+
+/* Titres */
+ .titre-page {
+    text-align: center;
+    margin-bottom: 26px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(204, 181, 153)
+}
+
+.titre-section {
+    margin-bottom: 20px;
+    font-size: 22px;
+    text-align: center;
+}
+
+.contenu-principal {
+    position: relative;
+    z-index: 1; /* garde le contenu au-dessus du background */
+    padding: 50px; /* espace autour du texte */
+    color: #666; /* si le background est sombre */
+}
+
+.background-floue {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("images/campus.jpg") center/cover no-repeat;
+    filter: blur(8px);
+    z-index: -1; /* derrière le contenu */
+}
+.titre-logo-container {
+    display: flex;
+    align-items: center; /* aligner logo et titre sur la même ligne */
+    gap: 30px; /* espace entre logo et titre */
+    position: relative;
+      color: #666;
+    z-index: 1;
+    margin-bottom: 40px; /* espace avec le texte en dessous */
+    margin-left: 40px;
+    gap: 40px;
+}
+
+
+.logo-iit {
+    margin-right: 300px;
+    width: 200px;       /* cercle plus grand */
+    height: 200px;
+    top: 120px;       /* ajuste selon ton design */
+    left: 10px; 
+    position: fixed;
+    border-radius: 50%; /* cercle parfait */
+    object-fit: contain; /* adapte l'image entière dans le cercle sans la couper */
+    border: 3px solid black;
+    background-color: gray; /* si image transparente */
+}
+.titre-section{
+    padding: auto;
+    color:#706363 ;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: oblique;
+}
+
+#menu_actuel{
+    background-color: rgb(204, 181, 153);
+}
+.menu-toggle {
+    display: none;
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    font-size: 28px;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    border: none;
+    cursor: pointer;
+    z-index: 5000;
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .barre-navigation {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 260px;
+        height: 100vh;
+        background-color: #020617;
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: 80px;
+        transition: left 0.3s ease;
+        z-index: 4000;
+        border-right: 1px solid #1f2937;
+    }
+
+    .barre-navigation.active {
+        left: 0;
+    }
+
+    .lien-nav,
+    .bouton-cv {
+        width: 100%;
+        padding: 15px 25px;
+        text-align: left;
+        border-bottom: 1px solid #1f2937;
+        border-radius: 0;
+    }
+     .titre-logo-container {
+        flex-direction: row;        /* logo et titre sur la même ligne */
+        align-items: center;        /* alignement vertical centré */
+        justify-content: center;    /* centrer horizontalement la ligne */
+        margin-left: 0;
+        margin-bottom: 20px;
+        gap: 15px;                  /* espace entre logo et titre */
+        text-align: center;
+    }
+
+    .titre-logo-container img {
+        width: 80px;                /* taille du logo sur mobile */
+        height: 80px;
+    }
+
+    .titre-logo-container h1 {
+        font-size: 22px;            /* taille du titre sur mobile */
+        margin: 0;
+    }
+       .layout-2-colonnes {
+        grid-template-columns: 1fr; /* une seule colonne */
+        gap: 20px;                  /* espace entre les blocs */
+    }
+
+    .bloc-frameworks,
+    .bloc-langues {
+        width: 100%;      /* prennent toute la largeur disponible */
+        padding: 20px;    /* garde du padding */
+        box-sizing: border-box;
+    }
+
+    /* Assure que bloc-langues reste sous bloc-frameworks */
+    .bloc-langues {
+        margin-top: 0;
+    }
+    .page-passions {
+        display: grid;           /* reste en grid */
+        grid-template-columns: 1fr; /* une seule colonne */
+        gap: 20px;               /* espace entre les blocs */
+        padding: 20px;           /* padding plus petit pour mobile */
+    }
+
+    .bloc {
+        width: 100%;             /* chaque bloc prend toute la largeur */
+        margin: 0 auto;          /* centrer si besoin */
+        box-sizing: border-box;
+        padding: 20px;           /* réduire un peu le padding interne */
+    }
+
+    /* Ajuster les titres si nécessaire */
+    .bloc h2 {
+        font-size: 20px;         /* titre plus petit sur mobile */
+        text-align: center;      /* centrer le titre */
+    }
+
+    /* Pour les items (images + texte) dans Mes Passions */
+    .items {
+        flex-direction: column;  /* empile verticalement */
+        gap: 15px;
+        align-items: center;     /* centrer les images */
+    }
+
+    .item img {
+        width: 150px;            /* réduire la taille des images sur mobile */
+        height: 150px;
+    }
+}
